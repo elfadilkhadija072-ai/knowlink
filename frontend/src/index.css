@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+
+  body {
+    @apply bg-[#FAFAFC] text-[#14183A];
+  }
+
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  a:focus-visible {
+    @apply outline-none ring-2 ring-[#5B50E0]/40 ring-offset-2;
+  }
+}
+
+.eyebrow {
+  @apply text-[11px] font-semibold uppercase tracking-[0.08em] text-[#6B7280];
+}
